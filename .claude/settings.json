@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash /home/don/.claude/hooks/scripts/inject-date.sh"
+          }
+        ]
+      }
+    ]
+  }
+}
